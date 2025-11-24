@@ -1,0 +1,8 @@
+matr = input("ingrese la matricula del estudoiante")
+not1 = float(input("ingrese la nota 1"))
+not2 = float(input("ingrese la nota 2"))
+not3 = float(input("ingrese la nota 3"))
+not4 = float(input("ingrese la nota 4"))
+not5 = float(input("ingrese la nota 5"))
+print("el promedio es",(not1+not2+not3+not4+not5)/5)
+print("la matrucula es", matr)

@@ -1,0 +1,5 @@
+nombre = input("Por favor, introduce tu nombre: ")
+color = input("tu color favorito es: ")
+print("Hola", nombre, "¡Bienvenido!")
+print("tu color favorito es el", color)
+print("gracias por participar")
